@@ -14,4 +14,4 @@ SMO is a lightweight, high-performance distributed architecture engineered to el
 The project is currently focused on hardening its core post-quantum cryptographic primitives, establishing deterministic state machine execution within capability-scoped virtual machines, and optimizing decentralized routing protocols. D.O.T Solutions is dedicated to evolving this ecosystem into a production-ready infrastructure layer designed specifically for resilient enterprise command orchestration and high-security operations.
 
 ---
-*Copyright © 2026 Distributed Offensive Technology Solutions Co., Ltd.*
+*Copyright © 2026 Distributed Offensive Technology Solutions*
