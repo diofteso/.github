@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/diofteso/smoframework/blob/main/docs/logo.svg" alt="diofteso Logo" width="160px">
+  <img src="https://github.com/diofteso/smoframework/blob/main/docs/public/logo.svg" alt="diofteso Logo" width="160px">
 </p>
 
 # About Distributed Offensive Technology Solutions (DiOfTeSo / @diofteso)
