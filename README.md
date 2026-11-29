@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://github.com/D-O-T-Solutions/smoframework/blob/main/docs/logo.svg" alt="D-O-T-Solutions Logo" width="160px">
+  <img src="https://github.com/diofteso/smoframework/blob/main/docs/public/logo.svg" alt="diofteso Logo" width="160px">
 </p>
 
-# About D.O.T Solutions
+# About Distributed Offensive Technology Solutions (DiOfTeSo / @diofteso)
 
 *Capability-scoped distributed execution runtime for untrusted mesh environments — incident response, fleet operations, intent-based orchestration.*
 
@@ -14,4 +14,4 @@ SMO is a lightweight, high-performance distributed architecture engineered to el
 The project is currently focused on hardening its core post-quantum cryptographic primitives, establishing deterministic state machine execution within capability-scoped virtual machines, and optimizing decentralized routing protocols. D.O.T Solutions is dedicated to evolving this ecosystem into a production-ready infrastructure layer designed specifically for resilient enterprise command orchestration and high-security operations.
 
 ---
-*Copyright (c) 2026 Distributed Offensive Technology Solutions Co., Ltd.*
+*Copyright © 2026 Distributed Offensive Technology Solutions*
