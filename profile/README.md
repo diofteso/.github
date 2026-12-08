@@ -48,6 +48,14 @@ Alongside our product development and security work, we are developing a badge p
   <img src="https://raw.githubusercontent.com/diofteso/smoframework/main/docs/diofteso-badges/v1.1.0/diofteso-collab.svg" alt="Collab with DiOfTeSo" width="175" height="45">
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/diofteso/smoframework/main/docs/diofteso-badges/shield-v1.0.0/diofteso-shield-verified.svg" alt="DiOfTeSo Verified shield" width="128" height="128">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/diofteso/smoframework/main/docs/diofteso-badges/shield-v1.0.0/diofteso-shield-protected.svg" alt="DiOfTeSo Protected shield" width="128" height="128">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/diofteso/smoframework/main/docs/diofteso-badges/shield-v1.0.0/diofteso-shield-collab.svg" alt="DiOfTeSo Collab shield" width="128" height="128">
+</p>
+
 - **Verified** - checks performed against a published scope.
 - **Protected** - active security support under an agreed scope.
 - **Collab** - a documented project collaboration.
