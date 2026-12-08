@@ -4,14 +4,66 @@
 
 # About Distributed Offensive Technology Solutions (DiOfTeSo / @diofteso)
 
-*Capability-scoped distributed execution runtime for untrusted mesh environments — incident response, fleet operations, intent-based orchestration.*
+DiOfTeSo is an independent collective of security researchers, developers, and freelance professionals collaborating under a shared name and brand.
 
+We are not an incorporated company and do not operate through a corporate entity. Members remain independent, manage their own professional engagements, and contribute to shared projects according to their interests and expertise.
 
-### The SMO Ecosystem (Secure Mesh Operation)
+Our work follows the spirit of open source: sharing knowledge, building in the open, respecting individual autonomy, and collaborating through voluntary contributions. DiOfTeSo provides a common identity for this work while recognizing each contributor's ownership, responsibilities, and contributions.
 
-SMO is a lightweight, high-performance distributed architecture engineered to eliminate single points of failure in corporate infrastructure. By discarding centralized servers and the massive overhead of traditional blockchain ledgers, SMO introduces an autonomous Local Consensus Engine powered by hybrid identity hierarchies and automated edge-node validation.
+## Research and engineering
 
-The project is currently focused on hardening its core post-quantum cryptographic primitives, establishing deterministic state machine execution within capability-scoped virtual machines, and optimizing decentralized routing protocols. D.O.T Solutions is dedicated to evolving this ecosystem into a production-ready infrastructure layer designed specifically for resilient enterprise command orchestration and high-security operations.
+Our interests span distributed systems, secure networking, systems programming, infrastructure software, and security tooling.
+
+We develop software, investigate technical problems, and share implementations and documentation through our repositories. Contributions may include code, research, testing, documentation, and design.
+
+## Products
+
+### Secure Mesh Operation (SMO)
+
+**SMO** is our current product in development, exploring capability-scoped distributed execution and mesh operations in C++20.
+
+The project brings together CLI applications with runtime, networking, identity, cryptographic providers, and storage components.
+
+SMO is under active development. Its repository documents the implementation, validation evidence, current limitations, and development roadmap.
+
+- [SMO repository](https://github.com/diofteso/smoframework)
+- [SMO documentation](https://diofteso.github.io/smoframework/)
+- [Project status](https://github.com/diofteso/smoframework/blob/main/docs/project/status.md)
+
+## Security services
+
+Individual members undertake security assessments, authorized penetration testing, infrastructure hardening, and technical consulting.
+
+Members may collaborate on engagements under the DiOfTeSo brand. The participating individuals agree directly with clients on authorization, scope, responsibilities, and deliverables. Each engagement identifies who performs and is responsible for the work.
+
+### DiOfTeSo badge programme
+
+Alongside our product development and security work, we are developing a badge programme for documented verification, active security support, and project collaboration.
+
+- **Verified** - checks performed against a published scope.
+- **Protected** - active security support under an agreed scope.
+- **Collab** - a documented project collaboration.
+
+Both **rectangular** and **shield** badge formats are supported in parallel with equal priority. The format is a visual choice; the label communicates the relationship or scope.
+
+The planned issuance system will connect both formats to the same public verification record, identifying the domain or project, participating members, scope, relevant dates, and current status.
+
+A badge will represent the documented work or relationship within that scope. It will not imply that a website is free of vulnerabilities or that every activity of its operator has been verified.
+
+## Open collaboration
+
+We welcome contributions, technical discussions, and collaboration aligned with our projects.
+
+Members and contributors retain their individual identities and receive credit for their work. Participation does not imply employment, company membership, or involvement in every DiOfTeSo project.
+
+For project contributions, please review the relevant repository's license, contribution guidelines, and security reporting instructions.
+
+## Contact
+
+- [GitHub organization](https://github.com/diofteso)
+- [Founder and maintainer](https://github.com/dotlinux26)
+- [Email](mailto:0206canh@gmail.com)
 
 ---
+
 *Copyright © 2026 Distributed Offensive Technology Solutions*
