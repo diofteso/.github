@@ -40,6 +40,14 @@ Members may collaborate on engagements under the DiOfTeSo brand. The participati
 
 Alongside our product development and security work, we are developing a badge programme for documented verification, active security support, and project collaboration.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/diofteso/smoframework/main/docs/diofteso-badges/v1.1.0/diofteso-verified.svg" alt="Verified by DiOfTeSo" width="175" height="45">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/diofteso/smoframework/main/docs/diofteso-badges/v1.1.0/diofteso-protected.svg" alt="Protected by DiOfTeSo" width="175" height="45">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/diofteso/smoframework/main/docs/diofteso-badges/v1.1.0/diofteso-collab.svg" alt="Collab with DiOfTeSo" width="175" height="45">
+</p>
+
 - **Verified** - checks performed against a published scope.
 - **Protected** - active security support under an agreed scope.
 - **Collab** - a documented project collaboration.
