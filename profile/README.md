@@ -41,19 +41,19 @@ Members may collaborate on engagements under the DiOfTeSo brand. The participati
 Alongside our product development and security work, we are developing a badge programme for documented verification, active security support, and project collaboration.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/diofteso/diofteso-badges/blob/main/v1.1.0/diofteso-verified.svg" alt="Verified by DiOfTeSo" width="175" height="45">
+  <img src="https://github.com/user-attachments/assets/6ccc426f-470a-4086-9b36-23d49e9ba1b1" alt="Verified by DiOfTeSo" width="175" height="45">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/diofteso/diofteso-badges/blob/main/v1.1.0/diofteso-protected.svg" alt="Protected by DiOfTeSo" width="175" height="45">
+  <img src="https://github.com/user-attachments/assets/c65ea99a-3863-4965-bfd3-b594c222995c" alt="Protected by DiOfTeSo" width="175" height="45">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/diofteso/diofteso-badges/blob/main/v1.1.0/diofteso-collab.svg" alt="Collab with DiOfTeSo" width="175" height="45">
+  <img src="https://github.com/user-attachments/assets/4c9a27b4-c8b5-473a-a796-f9b895bb8d12" alt="Collab with DiOfTeSo" width="175" height="45">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/diofteso/diofteso-badges/blob/main/shield-v1.0.0/diofteso-shield-verified.svg" alt="DiOfTeSo Verified shield" width="128" height="128">
+  <img src="https://github.com/user-attachments/assets/fd36f659-f7b7-484c-9457-f69c94b288d6" alt="DiOfTeSo Verified shield" width="128" height="128">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/diofteso/diofteso-badges/blob/main/shield-v1.0.0/diofteso-shield-protected.svg" alt="DiOfTeSo Protected shield" width="128" height="128">
+  <img src="https://github.com/user-attachments/assets/cf6988a9-0a65-4947-aec5-e8d541aa9dc3" alt="DiOfTeSo Protected shield" width="128" height="128">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/diofteso/diofteso-badges/blob/main/shield-v1.0.0/diofteso-shield-collab.svg" alt="DiOfTeSo Collab shield" width="128" height="128">
+  <img src="https://github.com/user-attachments/assets/c3c3a0be-b98b-4bef-a105-88d61358d17b" alt="DiOfTeSo Collab shield" width="128" height="128">
 </p>
 
 - **Verified** - checks performed against a published scope.
